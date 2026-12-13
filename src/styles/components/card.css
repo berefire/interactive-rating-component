@@ -18,7 +18,7 @@
         border-radius: var(--radius-icon-circle);
     }
 
-    #rating-title {
+    .rating-title {
         font-size: var(--fs-title-form);
         line-height: var(--lh-title-form);
         font-weight: var(--fw-bold);
