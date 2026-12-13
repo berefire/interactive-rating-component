@@ -4,4 +4,10 @@
       opacity 300ms ease,
       transform 300ms ease;
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fade {
+      transition: none;
+    }
+  }
 }
