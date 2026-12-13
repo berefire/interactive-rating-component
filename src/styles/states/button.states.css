@@ -1,5 +1,5 @@
 @layer states {
-    .button:is(:not(:disabled)) {
+    .button:is(:not(:disabled)):hover {
         background-color: var(--bg-button-submit-hover);
     }
 
